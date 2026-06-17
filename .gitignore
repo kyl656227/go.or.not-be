@@ -1,0 +1,23 @@
+# Spring Boot
+gamilmalah-be/.env
+gamilmalah-be/build/
+gamilmalah-be/.gradle/
+gamilmalah-be/out/
+gamilmalah-be/*.class
+
+# React Native / Expo
+gamilmalah-app/node_modules/
+gamilmalah-app/.expo/
+gamilmalah-app/dist/
+gamilmalah-app/.env
+gamilmalah-app/android/
+gamilmalah-app/ios/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
